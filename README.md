@@ -1,1 +1,1 @@
-# Java-Practice-Problem-Solving-
+# Java Practice Problem Solving
